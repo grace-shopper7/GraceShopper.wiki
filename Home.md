@@ -17,10 +17,10 @@ user:
 - address 
 - phone number
 - admin
+- shopping-cart
 
 book:
 - title
-- author
 - date created
 - quantity
 - price
@@ -34,15 +34,12 @@ book:
 author:
 - firstname
 - lastname
-- books
 - bio
 - D.O.B
 - country of origin
 - imageurl
 
 review:
-- reviewed by
-- booking be reviewed
 - rating
 - review content
 - date 
@@ -54,10 +51,12 @@ hooks - BEFORE PURCHASE
 
 
 associations - use aliases for simplicity
-author has many book
-book has one author
-user has many books
-books has many users 
+- author has many book
+- book has one author
+- user has many books
+- books has many users 
+- user has many reviews
+- book has many reviews
 
 
 
@@ -71,6 +70,12 @@ routes:
 - find all author
 
 - find all reviews
+
+- find individual book
+
+- find individual author
+
+- get shopping cart
 
 - add book
 
@@ -86,9 +91,55 @@ routes:
 
 - edit review
 
-- delete
+- delete review
 
-querying:
+- add user/member - registry
+
+- edit user/member
+
+- add to shopping cart - put request adding id to user shopping cart - dynamic url
+
+- delete shopping cart
+
+
+
+
+
+
+States:
+
+- authors
+- books
+- current user
+- shopping cart
+
+
+
+views/components
+home page:
+- navbar - search, login/user-info, shopping cart
+- sidebar
+- most purchased
+- footer
+
+
+single book:
+
+
+single author:
+
+
+shopping cart:
+
+
+user page:
+
+
+genre pages:
+
+
+
+
 
 
 
