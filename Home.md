@@ -72,8 +72,8 @@ associations - use aliases for simplicity
 routes:
 
 
-
-//
+COMPLETED:
+// X
 - add book
 
 - edit book
@@ -81,8 +81,8 @@ routes:
 - find individual book
 
 - find-all book
-//
 
+// X
 - add author
 
 - edit author 
@@ -93,7 +93,7 @@ routes:
 
 - find individual author
 
-//
+// X
 - add review 
 
 - edit review
@@ -102,22 +102,21 @@ routes:
 
 - find all reviews
 
-//
-
-
+// X
 - add user/member - registry ???
 
 - edit user/member
 
 
-
-//
-
+INCOMPLETE:
+// 
 - add to shopping cart - put request adding id to user shopping cart - dynamic url
 
 - delete shopping cart
 
 - get shopping cart
+
+Requires instance methods to edit amount of stock. Requires eager loading
 
 //
 
