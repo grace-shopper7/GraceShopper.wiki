@@ -17,7 +17,6 @@ user:
 - address 
 - phone number
 - admin
-- shopping-cart
 
 book:
 - title
@@ -44,6 +43,10 @@ review:
 - review content
 - date 
 
+cart: 
+- completed (boolean)
+- status (shipped/delivered/etc)
+
 
 hooks - BEFORE PURCHASE
 - number puchased increases after purchase 
@@ -51,14 +54,11 @@ hooks - BEFORE PURCHASE
 
 
 associations - use aliases for simplicity
-- author has many book
-- book has one author
-- user has many books
-- books has many users 
-- user has many reviews
-- book has many reviews
-
-
+- author has many book, book has one author
+- user has many reviews, review belongs to one user
+- book has many reviews, review belongs to one book
+- user has many carts, cart has one user
+- cart has many books, books belong to many carts
 
 
 routes:
