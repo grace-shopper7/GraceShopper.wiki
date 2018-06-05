@@ -16,14 +16,14 @@ user:
 - email address
 - address 
 - phone number
-- admin
+- admin (boolean)
 
 book:
 - title
 - date created
 - quantity
-- price
-- genres
+- price (Integer, divide by 100)
+- genre
 - description
 - publisher
 - condition 
