@@ -59,6 +59,8 @@ associations - use aliases for simplicity
 - book has many reviews, review belongs to one book
 - user has many carts, cart has one user
 - cart has many books, books belong to many carts
+- user has many addresses, address can have many users
+- cart has one address, address belongs to many carts
 
 
 routes:
