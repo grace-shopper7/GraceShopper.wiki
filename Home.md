@@ -63,23 +63,17 @@ associations - use aliases for simplicity
 
 routes:
 
-- find-all book
 
-- find all genre
 
-- find all author
-
-- find all reviews
-
-- find individual book
-
-- find individual author
-
-- get shopping cart
-
+//
 - add book
 
 - edit book
+
+- find individual book
+
+- find-all book
+//
 
 - add author
 
@@ -87,19 +81,40 @@ routes:
 
 - delete author
 
+- find all author
+
+- find individual author
+
+//
 - add review 
 
 - edit review
 
 - delete review
 
-- add user/member - registry
+- find all reviews
+
+//
+
+
+- add user/member - registry ???
 
 - edit user/member
+
+
+
+//
 
 - add to shopping cart - put request adding id to user shopping cart - dynamic url
 
 - delete shopping cart
+
+- get shopping cart
+
+//
+
+- find all genre
+
 
 
 
