@@ -47,6 +47,12 @@ cart:
 - completed (boolean)
 - status (shipped/delivered/etc)
 
+address:
+- street (name and number)
+- zipcode
+- city
+- state
+- country
 
 hooks - BEFORE PURCHASE
 - number puchased increases after purchase 
@@ -58,7 +64,7 @@ associations - use aliases for simplicity
 - user has many reviews, review belongs to one user
 - book has many reviews, review belongs to one book
 - user has many carts, cart has one user
-- cart has many books, books belong to many carts
+- cart has many books, books belong to many carts (also has quantity)
 - user has many addresses, address can have many users
 - cart has one address, address belongs to many carts
 
